@@ -13,7 +13,7 @@
     "@types/supertest": "^6.0.3",
     "alpinejs": "^3.14.9",
     "antd": "^6.1.1",
-    "axios": "^1.7.8",
+    "axios": "^1.22.0",
     "classnames": "^2.5.1",
     "d3": "^7.9.0",
     "date-fns": "^4.1.0",
